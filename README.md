@@ -1,2 +1,2 @@
 # paragraph
-ami kichui jani na
+ A small JavaScript practice project using HTML and CSS.
